@@ -97,6 +97,7 @@ def health_check():
     """Health check endpoint"""
     return jsonify({'status': 'healthy'})
 
+
 if __name__ == '__main__':
     print("🚀 Starting AI Knowledge Graph Builder with Neo4j...")
     app.run(debug=True, port=5000)
