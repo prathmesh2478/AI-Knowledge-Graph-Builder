@@ -1,0 +1,110 @@
+# -------------------------------
+# OS Files
+# -------------------------------
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+
+# -------------------------------
+# Python
+# -------------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+
+# C extensions
+*.so
+
+# Virtual Environments
+env/
+venv/
+ENV/
+.venv/
+.env/
+
+# Python egg metadata
+*.egg
+*.egg-info/
+dist/
+build/
+develop-eggs/
+.eggs/
+.installed.cfg
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage reports
+.pytest_cache/
+.coverage*
+htmlcov/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# -------------------------------
+# Flask / Web Projects
+# -------------------------------
+instance/
+*.db
+*.sqlite3
+
+# Flask caches
+*.log
+
+# Bytecode cache
+**/__pycache__/
+
+# Static build artifacts
+staticfiles/
+static/uploads/
+static/cache/
+
+# -------------------------------
+# VS Code
+# -------------------------------
+.vscode/
+.vscode/*
+
+# -------------------------------
+# Node / React (if using frontend)
+# -------------------------------
+node_modules/
+npm-debug.log
+yarn-error.log
+build/
+
+# -------------------------------
+# Environment / Secrets
+# -------------------------------
+.env
+.env.local
+.env.production
+.env.development
+*.pem
+*.key
+*.secret
+*.token
+
+# -------------------------------
+# Other
+# -------------------------------
+logs/
+*.log
+*.tmp
+*.bak
+*.swp
